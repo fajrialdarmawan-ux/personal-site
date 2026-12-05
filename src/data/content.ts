@@ -37,7 +37,7 @@ export const projects: Project[] = [
   },
   {
     slug: "pengelolaan-sampah",
-    title: "Lingkungan.com - Platform Pengelolaan Sampah",
+    title: "Lingkungan.co - Platform Pengelolaan Sampah",
     description:
       "Platform web untuk mencatat, memantau, dan mengelola alur pengumpulan sampah — dari input warga/petugas sampai rekap laporan. Sistem ini bertujuan untuk meningkatkan efisiensi pengelolaan sampah di tingkat desa dan memberikan transparansi kepada warga terkait proses pengelolaan sampah.",
     stack: ["PHP", "MySql", "Javascript"], 
