@@ -72,7 +72,7 @@ export const experience: ExperienceItem[] = [
     org: "Sinipoto Indonesia",
     period: "Oktober 2025 - Sekarang",
     location: "Bandung, indonesia",
-    type: "Kerja",
+    type: "Freelance",
     points: [
       "Bertanggung jawab atas pengelolaan dan operasional photobooth dalam berbagai acara, termasuk perencanaan, koordinasi tim, dan pemeliharaan peralatan.",
       "Mengembangkan strategi pemasaran untuk meningkatkan visibilitas dan penggunaan layanan photobooth, serta berkolaborasi dengan tim kreatif untuk menciptakan pengalaman yang menarik bagi pelanggan.",
